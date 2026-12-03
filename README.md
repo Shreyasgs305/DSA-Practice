@@ -9,6 +9,7 @@ My DSA practice repository containing solved problems, approaches, time and spac
 | [0001-two-sum](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,4 +30,8 @@ My DSA practice repository containing solved problems, approaches, time and spac
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0014-longest-common-prefix) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
