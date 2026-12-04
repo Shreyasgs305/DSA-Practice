@@ -12,6 +12,7 @@ My DSA practice repository containing solved problems, approaches, time and spac
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0066-plus-one) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,4 +39,8 @@ My DSA practice repository containing solved problems, approaches, time and spac
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0027-remove-element) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
