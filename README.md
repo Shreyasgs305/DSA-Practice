@@ -15,6 +15,7 @@ My DSA practice repository containing solved problems, approaches, time and spac
 | [0035-search-insert-position](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -59,4 +60,8 @@ My DSA practice repository containing solved problems, approaches, time and spac
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0011-container-with-most-water) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
