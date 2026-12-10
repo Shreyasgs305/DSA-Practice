@@ -17,6 +17,7 @@ My DSA practice repository containing solved problems, approaches, time and spac
 | [0088-merge-sorted-array](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,4 +65,8 @@ My DSA practice repository containing solved problems, approaches, time and spac
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0136-single-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Shreyasgs305/DSA-Practice/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
